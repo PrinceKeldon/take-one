@@ -1,0 +1,25 @@
+{
+  "cli": {
+    "version": ">= 10.0.0"
+  },
+  "build": {
+    "preview": {
+  "distribution": "internal",
+  "android": {
+    "buildType": "apk"
+  },
+  "env": {
+    "EXPO_PUBLIC_SUPABASE_URL": "https://plcfuokzobuqlrifhbbs.supabase.co",
+    "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBsY2Z1b2t6b2J1cWxyaWZoYmJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUyMzAwNDgsImV4cCI6MjEwMDgwNjA0OH0.ODOaYHih3xF-CICiOe3z9fsHEdtFSI2bNW9BxEhnjDI"
+  }
+},
+    "production": {
+      "android": {
+        "buildType": "app-bundle"
+      }
+    }
+  },
+  "submit": {
+    "production": {}
+  }
+}
