@@ -9,8 +9,8 @@
     "buildType": "apk"
   },
   "env": {
-    "EXPO_PUBLIC_SUPABASE_URL": "https://plcfuokzobuqlrifhbbs.supabase.co",
-    "EXPO_PUBLIC_SUPABASE_ANON_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBsY2Z1b2t6b2J1cWxyaWZoYmJzIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUyMzAwNDgsImV4cCI6MjEwMDgwNjA0OH0.ODOaYHih3xF-CICiOe3z9fsHEdtFSI2bNW9BxEhnjDI"
+    "EXPO_PUBLIC_SUPABASE_URL": "$EXPO_PUBLIC_SUPABASE_URL",
+    "EXPO_PUBLIC_SUPABASE_ANON_KEY": "$EXPO_PUBLIC_SUPABASE_ANON_KEY"
   }
 },
     "production": {
