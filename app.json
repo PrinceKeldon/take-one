@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "Take One",
+    "slug": "take-one",
+    "scheme": "takeone",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.keldon.takeone",
+      "adaptiveIcon": {
+        "backgroundColor": "#F7F3EA"
+      }
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "4bb98c94-5e75-4f42-bf93-c0da2ef87ffc"
+      }
+    },
+    "owner": "agent1"
+  }
+}

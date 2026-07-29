@@ -1,0 +1,19 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+
+# never commit real credentials
+.env
+.env.local
+
+# native build artifacts if you ever eject
+ios/
+android/
+
+.idea/
+.artifacts/
+.npm/
+
+.DS_Store
