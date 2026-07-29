@@ -17,3 +17,4 @@ android/
 .npm/
 
 .DS_Store
+.gradle/
